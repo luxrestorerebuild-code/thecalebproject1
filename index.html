@@ -266,6 +266,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
       <div>
         <h2>Help us help them.</h2>
         <p class="lede">Donations pay for emergency supplies, food, and housing costs for veterans in our community. Our 501(c)(3) application is pending with the IRS, so gifts are not yet tax-deductible.</p>
+        <p class="lede" id="fdacs-notice"><strong>[NEEDED: FDACS disclosure statement and registration number: paste exact text from fdacs.gov]</strong></p>
         <div class="help">
           <div class="box">
             <h3>Give online</h3>
@@ -395,7 +396,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
     if (key === 'help') return { t: 'Get help now', i: 'Call or text any time. Tap Copy, or use Open if your phone allows it.', r: [
       { l: 'Phone / Text', v: PHONE, h: 'tel:3528816856', o: 'Call' },
       { l: 'Email', v: EMAIL, h: 'mailto:' + EMAIL, o: 'Email' } ] };
-    if (key === 'give') return { t: 'Support the mission', i: 'Gifts help veterans in Southwest Florida with shelter, food, and other needs.', r: [
+    if (key === 'give') return { t: 'Support the mission', i: 'Gifts help veterans in Southwest Florida with shelter, food, and other needs. [NEEDED: FDACS disclosure statement and registration number: paste exact text from fdacs.gov]', r: [
       { l: 'Cash App', v: '$Bradleybaird0' },
       { l: 'PayPal and Venmo', v: 'Bradley Baird' },
       { l: 'Questions about giving', v: PHONE, h: 'tel:3528816856', o: 'Call' } ] };
