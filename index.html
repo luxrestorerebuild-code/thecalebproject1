@@ -266,13 +266,11 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
       <div>
         <h2>Help us help them.</h2>
         <p class="lede">Donations pay for emergency supplies, food, and housing costs for veterans in our community. Our 501(c)(3) application is pending with the IRS, so gifts are not yet tax-deductible.</p>
-        <p class="lede" id="fdacs-notice"><strong>[NEEDED: FDACS disclosure statement and registration number: paste exact text from fdacs.gov]</strong></p>
         <div class="help">
           <div class="box">
             <h3>Give online</h3>
-            <p>Send a gift with any of these.</p>
-            <div class="big">Cash App $Bradleybaird0</div>
-            <p style="margin-top:10px">PayPal and Venmo: Bradley Baird</p>
+            <p>Online giving is being set up. To give now, call or text us.</p>
+            <div class="big">352-881-6856</div>
             <button type="button" class="btn primary" data-modal="give">Show Giving Details</button>
           </div>
           <div class="box">
@@ -362,7 +360,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
 <footer>
   <div class="wrap">
     <div>© The Caleb Project · Cape Coral, Florida</div>
-    <div>352-881-6856 · Luxrestorerebuild@gmail.com · <a href="privacy.html">Privacy Policy</a></div>
+    <div>352-881-6856 · Luxrestorerebuild@gmail.com</div>
   </div>
 </footer>
 
@@ -396,10 +394,8 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
     if (key === 'help') return { t: 'Get help now', i: 'Call or text any time. Tap Copy, or use Open if your phone allows it.', r: [
       { l: 'Phone / Text', v: PHONE, h: 'tel:3528816856', o: 'Call' },
       { l: 'Email', v: EMAIL, h: 'mailto:' + EMAIL, o: 'Email' } ] };
-    if (key === 'give') return { t: 'Support the mission', i: 'Gifts help veterans in Southwest Florida with shelter, food, and other needs. [NEEDED: FDACS disclosure statement and registration number: paste exact text from fdacs.gov]', r: [
-      { l: 'Cash App', v: '$Bradleybaird0' },
-      { l: 'PayPal and Venmo', v: 'Bradley Baird' },
-      { l: 'Questions about giving', v: PHONE, h: 'tel:3528816856', o: 'Call' } ] };
+    if (key === 'give') return { t: 'Support the mission', i: 'Online giving is being set up. Gifts help veterans in Southwest Florida with shelter, food, and other needs.', r: [
+      { l: 'To give now, call or text', v: PHONE, h: 'tel:3528816856', o: 'Call' } ] };
     return { t: 'Send your message', i: 'Copy the message, then text it to ' + PHONE + '.', r: [
       { l: 'Message', v: msg },
       { l: 'Text to', v: PHONE, h: 'sms:3528816856?&body=' + encodeURIComponent(msg), o: 'Open Text App' } ] };
